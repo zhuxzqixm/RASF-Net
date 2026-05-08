@@ -1,0 +1,71 @@
+Training model named:
+   mono_mode_2
+Models and tensorboard events files are saved to:
+   /8t/weiguanghui/yy/CADepth-master-main/tmp
+Training is using:
+   cuda
+Using split:
+   eigen_zhou
+There are 39810 training items and 4424 validation items
+
+Training
+epoch   0 | batch      0 | examples/s:   2.5 | loss: 0.15904 | time elapsed: 00h00m10s | time left: 00h00m00s
+epoch   0 | batch    250 | examples/s:  13.6 | loss: 0.13725 | time elapsed: 00h03m59s | time left: 17h33m29s
+epoch   0 | batch    500 | examples/s:  13.4 | loss: 0.11560 | time elapsed: 00h07m47s | time left: 17h05m25s
+epoch   0 | batch    750 | examples/s:  13.6 | loss: 0.13093 | time elapsed: 00h11m35s | time left: 16h53m44s
+epoch   0 | batch   1000 | examples/s:  13.6 | loss: 0.12031 | time elapsed: 00h15m23s | time left: 16h45m40s
+epoch   0 | batch   1250 | examples/s:  13.6 | loss: 0.11263 | time elapsed: 00h19m11s | time left: 16h39m05s
+epoch   0 | batch   1500 | examples/s:  13.4 | loss: 0.12403 | time elapsed: 00h22m58s | time left: 16h33m27s
+epoch   0 | batch   1750 | examples/s:  13.6 | loss: 0.12816 | time elapsed: 00h26m46s | time left: 16h28m22s
+epoch   0 | batch   2000 | examples/s:  13.5 | loss: 0.12396 | time elapsed: 00h30m34s | time left: 16h23m34s
+Training
+epoch   1 | batch    683 | examples/s:  13.5 | loss: 0.10072 | time elapsed: 01h00m19s | time left: 15h40m05s
+epoch   1 | batch   2683 | examples/s:  13.6 | loss: 0.11258 | time elapsed: 01h29m56s | time left: 15h04m28s
+Training
+epoch   2 | batch   1366 | examples/s:  13.6 | loss: 0.10981 | time elapsed: 01h59m39s | time left: 14h32m35s
+Training
+epoch   3 | batch     49 | examples/s:  13.6 | loss: 0.11860 | time elapsed: 02h29m21s | time left: 14h01m31s
+epoch   3 | batch   2049 | examples/s:  13.6 | loss: 0.09876 | time elapsed: 02h58m59s | time left: 13h30m31s
+Training
+epoch   4 | batch    732 | examples/s:  13.6 | loss: 0.08842 | time elapsed: 03h28m43s | time left: 13h00m21s
+epoch   4 | batch   2732 | examples/s:  13.6 | loss: 0.08956 | time elapsed: 03h58m22s | time left: 12h29m58s
+Training
+epoch   5 | batch   1415 | examples/s:  13.6 | loss: 0.09715 | time elapsed: 04h28m04s | time left: 11h59m54s
+Training
+epoch   6 | batch     98 | examples/s:  13.6 | loss: 0.09150 | time elapsed: 04h57m46s | time left: 11h29m56s
+epoch   6 | batch   2098 | examples/s:  13.6 | loss: 0.09341 | time elapsed: 05h27m24s | time left: 10h59m52s
+Training
+epoch   7 | batch    781 | examples/s:  13.5 | loss: 0.08772 | time elapsed: 05h57m05s | time left: 10h29m58s
+epoch   7 | batch   2781 | examples/s:  13.5 | loss: 0.06764 | time elapsed: 06h26m43s | time left: 10h00m00s
+Training
+epoch   8 | batch   1464 | examples/s:  13.5 | loss: 0.07727 | time elapsed: 06h56m25s | time left: 09h30m12s
+Training
+epoch   9 | batch    147 | examples/s:  13.6 | loss: 0.08218 | time elapsed: 07h26m07s | time left: 09h00m23s
+epoch   9 | batch   2147 | examples/s:  13.5 | loss: 0.08102 | time elapsed: 07h55m46s | time left: 08h30m33s
+Training
+epoch  10 | batch    830 | examples/s:  13.5 | loss: 0.07796 | time elapsed: 08h25m30s | time left: 08h00m49s
+epoch  10 | batch   2830 | examples/s:  13.5 | loss: 0.08150 | time elapsed: 08h55m08s | time left: 07h31m00s
+Training
+epoch  11 | batch   1513 | examples/s:  13.5 | loss: 0.07524 | time elapsed: 09h24m51s | time left: 07h01m15s
+Training
+epoch  12 | batch    196 | examples/s:  13.3 | loss: 0.08775 | time elapsed: 09h54m33s | time left: 06h31m30s
+epoch  12 | batch   2196 | examples/s:  13.5 | loss: 0.07882 | time elapsed: 10h24m17s | time left: 06h01m47s
+Training
+epoch  13 | batch    879 | examples/s:  13.5 | loss: 0.08132 | time elapsed: 10h54m01s | time left: 05h32m04s
+epoch  13 | batch   2879 | examples/s:  13.5 | loss: 0.09243 | time elapsed: 11h23m40s | time left: 05h02m18s
+Training
+epoch  14 | batch   1562 | examples/s:  13.6 | loss: 0.08077 | time elapsed: 11h53m21s | time left: 04h32m33s
+Training
+epoch  15 | batch    245 | examples/s:  13.6 | loss: 0.07412 | time elapsed: 12h23m04s | time left: 04h02m50s
+epoch  15 | batch   2245 | examples/s:  13.6 | loss: 0.06676 | time elapsed: 12h52m42s | time left: 03h33m05s
+Training
+epoch  16 | batch    928 | examples/s:   7.3 | loss: 0.08141 | time elapsed: 13h45m48s | time left: 03h08m42s
+epoch  16 | batch   2928 | examples/s:   7.0 | loss: 0.07753 | time elapsed: 14h40m39s | time left: 02h42m36s
+Training
+epoch  17 | batch   1611 | examples/s:   6.9 | loss: 0.07248 | time elapsed: 15h35m30s | time left: 02h14m31s
+Training
+epoch  18 | batch    294 | examples/s:   7.4 | loss: 0.07523 | time elapsed: 16h31m12s | time left: 01h44m44s
+epoch  18 | batch   2294 | examples/s:   7.5 | loss: 0.07507 | time elapsed: 17h25m58s | time left: 01h13m13s
+Training
+epoch  19 | batch    977 | examples/s:   7.3 | loss: 0.07287 | time elapsed: 18h20m49s | time left: 00h40m14s
+epoch  19 | batch   2977 | examples/s:   7.3 | loss: 0.07382 | time elapsed: 19h16m52s | time left: 00h05m57s
